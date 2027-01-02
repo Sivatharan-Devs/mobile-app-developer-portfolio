@@ -7,41 +7,41 @@
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
-    <main class="profile">
-      <p class="eyebrow">Application Developer</p>
-      <h1>Sivatharan®</h1>
+    <!-- Site Header (shared by all pages) -->
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="brand" aria-label="PortfolioSTN - home">
+          Portfolio-STN
+          <sup>®</sup>
+        </a>
 
-      <img
-        src="assets/images/stn-white.png"
-        alt="Portrait of Sivatharan wharing white hoodie"
-      />
+        <nav class="main-nav" aria-label="Primary">
+          <a href="index.html" class="is-active" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Service</a>
+          <a href="contact.html">Contact</a>
+        </nav>
 
-      <p>
-        I turn ideas into high-performing,
-        <strong>cross-platform mobile apps</strong> backed by clean architecture
-        and scalable code. Open to new <em>freelance</em> opportunities.
-      </p>
-
-      <h2>Services</h2>
-      <ul id="services-list">
-        <li>App Design</li>
-        <li>App Development</li>
-        <li>Web Design</li>
-        <li>Web Development</li>
-        <li>AI Automation</li>
-      </ul>
-
-      <h2>Find me</h2>
-      <p>
-        <a href="mailto:info@portfoliob.com">Email me</a>
-        <a href="#services-list">Jump to services</a>
-        <a
-          href="https://github.com/Sivatharan-Devs"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Visit my Github</a
+        <button
+          class="menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          data-menu-open
         >
-      </p>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- main content: only this part will be changed between pages -->
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow">Application Developer</p>
+        <h1>Sivatharan®</h1>
+        <p>Portfolio under construction - section by section</p>
+      </section>
     </main>
   </body>
 </html>
